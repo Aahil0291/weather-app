@@ -13,6 +13,8 @@ form.addEventListener("submit",
         let getapi=await getdata.json()
         console.log(getapi);
 
+        form.reset()
+
 
         if(getapi.cod=="404"){
             output.innerHTML=`<div><h1 class=" text-center mt-[50px] font-bold text-[30px] text-white">${getapi.message}</h1> </div>`
